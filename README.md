@@ -51,6 +51,6 @@ Dosyayı her açılışta elle çalıştırmamak için Windows başlangıç klas
 
 <div align="center">
 
-© **Engin ARSLAN** 2025 ~ [arslanengin.com.tr](https://arslanengin.com.tr)
+© **Engin ARSLAN** 2025
 
 </div>
